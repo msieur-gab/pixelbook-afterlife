@@ -1,0 +1,51 @@
+# Pixelbook Afterlife
+
+A second life for the 2017 Google Pixelbook (codename "eve") on Linux.
+
+The Pixelbook is a beautiful, carefully made machine: a thin aluminium body,
+a keyboard that's a pleasure to type on, and a 3:2 touchscreen that folds all
+the way round. Linux starts fine on it, but sound, brightness, the keyboard
+light, the top-row keys and the touchpad don't work as they should. Each
+script here fixes one of those.
+
+**The illustrated guide: https://msieur-gab.github.io/pixelbook-afterlife/**
+
+## The fixes
+
+| Script | What it does |
+| --- | --- |
+| `speakers/eve-speakers-setup.sh` | Built-in speakers instead of "Dummy Output" |
+| `microphone/eve-microphone-setup.sh` | A working microphone at a usable level |
+| `screen-brightness/eve-screen-brightness-setup.sh` | Brightness keys that work, also on the login and lock screens; no flicker |
+| `keyboard/install-eve-kbd.sh` | Keyboard light set from the light sensor; Alt + ↑ / Alt + ↓ to adjust |
+| `keyboard-mapper/eve-top-row-setup.sh` | The top-row keys do what they show: Back, Refresh, Screenshot, Overview, media |
+| `touchpad/eve-touchpad-setup.sh` | Alt + click opens the right-click menu |
+| `display/eve-display-setup.sh` | 125%, 150% and 175% scaling that keep the 3:2 shape |
+| `webcam/eve-webcam-setup.sh` | Tuned webcam picture, kept after restarts and sleep |
+| `performance/eve-performance-tuneup.sh` | Compressed memory swap and fewer background services |
+
+## Before you start
+
+Linux must already be installed. The Pixelbook needs MrChromebox's firmware
+(RW_LEGACY or UEFI Full ROM) to start it: https://docs.mrchromebox.tech/
+
+## Install
+
+```
+git clone https://github.com/msieur-gab/pixelbook-afterlife
+cd pixelbook-afterlife
+bash speakers/eve-speakers-setup.sh
+```
+
+Run only the fixes you need, in any order. Each asks for your password once
+and is safe to run again. `bash bootstrap.sh` runs the common four: keyboard
+light, screen brightness, speakers and performance. Only the screen
+brightness fix needs a restart.
+
+## Compatibility
+
+- **Device:** Google Pixelbook (2017, "eve") only. Every script checks for the
+  Pixelbook's own parts and stops if it doesn't find them.
+- **System:** Zorin OS 18 and Ubuntu 24.04, GNOME on Wayland, kernel 6.x.
+- **Not fixable:** the headphone jack (its audio chip isn't exposed to Linux);
+  the webcam stays 720p.
