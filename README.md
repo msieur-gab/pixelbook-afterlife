@@ -49,3 +49,10 @@ brightness fix needs a restart.
 - **System:** Zorin OS 18 and Ubuntu 24.04, GNOME on Wayland, kernel 6.x.
 - **Not fixable:** the headphone jack (its audio chip isn't exposed to Linux);
   the webcam stays 720p.
+
+## No warranty
+
+These scripts change system files and run with administrator rights. They are
+offered as they are, without any guarantee: use them at your own risk. The
+author is not responsible for any damage, data loss or other problem that
+comes from using them. See [LICENSE](LICENSE) (MIT).
