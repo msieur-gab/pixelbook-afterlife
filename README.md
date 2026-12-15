@@ -57,7 +57,6 @@ offered as they are, without any guarantee: use them at your own risk. The
 author is not responsible for any damage, data loss or other problem that
 comes from using them.
 
-```
 MIT License
 
 Copyright (c) 2026 msieur-gab
@@ -79,4 +78,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-```
